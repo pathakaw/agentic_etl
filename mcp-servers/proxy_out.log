@@ -1,0 +1,5 @@
+2026/03/04 21:15:22 Authorizing with Application Default Credentials
+2026/03/04 21:15:22 [aimlgcp:us-central1:agenticetl] Listening on 127.0.0.1:3306
+2026/03/04 21:15:22 The proxy has started successfully and is ready for new connections!
+2026/03/04 21:17:45 [aimlgcp:us-central1:agenticetl] Accepted connection from 127.0.0.1:59918
+2026/03/04 21:17:47 [aimlgcp:us-central1:agenticetl] client closed the connection

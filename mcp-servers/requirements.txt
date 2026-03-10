@@ -1,0 +1,8 @@
+mcp
+GitPython
+jira
+psycopg2-binary
+python-dotenv
+cloud-sql-python-connector
+PyMySQL
+google-cloud-bigquery
